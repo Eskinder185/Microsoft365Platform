@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Microsoft 365 Platform Administration Lab — governance framework, PowerShell inventory scripts, Power Platform review, and enterprise IT documentation portfolio project.">
+  <meta name="keywords" content="Microsoft 365, SharePoint, Teams, OneDrive, Power Platform, PowerShell, governance, IT administration">
+  <title>Microsoft 365 Platform Administration Lab</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <img src="assets/favicon.svg" alt="" width="28" height="28">
+        <span>M365 Admin Lab</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#problem">Problem</a>
+        <a href="#solution">Solution</a>
+        <a href="#artifacts">Artifacts</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#security">Security</a>
+        <a href="#automation">Scripts</a>
+        <a href="#findings">Findings</a>
+        <a href="#resume">Resume</a>
+        <a href="#interview">Interview</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1. Hero -->
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <span class="hero-badge">Portfolio Project &middot; Simulated Lab Data</span>
+        <h1>Microsoft 365 Platform Administration Lab</h1>
+        <p class="hero-subtitle">
+          Microsoft 365 &middot; SharePoint Online &middot; Teams &middot; OneDrive &middot; Power Platform &middot; Power Automate &middot; PowerShell &middot; Governance
+        </p>
+        <p class="hero-summary">
+          A simulated enterprise IT lab focused on Microsoft 365 governance, platform administration,
+          access control, Power Platform review, and automation — built for recruiters, hiring managers,
+          and technical interviewers to evaluate in minutes.
+        </p>
+        <div class="hero-actions">
+          <a id="btn-github" class="btn btn-primary" href="#" target="_blank" rel="noopener">View GitHub Repository</a>
+          <a class="btn btn-secondary" href="#artifacts" data-repo-path="docs/README.md" target="_blank" rel="noopener">View Documentation</a>
+          <a class="btn btn-secondary" href="#findings" data-repo-path="reports/sample-governance-review-report.md" target="_blank" rel="noopener">View Sample Reports</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Business Problem -->
+    <section class="section" id="problem">
+      <div class="container">
+        <div class="section-header">
+          <h2>Business Problem</h2>
+          <p>After Microsoft 365 rollout, organizations accumulate collaboration debt. This lab models the operational challenges platform and IT support teams face.</p>
+        </div>
+        <ul class="problem-list">
+          <li>
+            <strong>Microsoft Teams sprawl</strong>
+            <span>Duplicate workspaces like <code>FIN-Budget-Team</code> vs <code>FINANCE BUDGET TEAM</code> scatter data and confuse users.</span>
+          </li>
+          <li>
+            <strong>Duplicate or unused SharePoint sites</strong>
+            <span>Orphaned sites such as <code>temp-site</code> and <code>SharedDocuments-Old</code> consume storage and retain stale permissions.</span>
+          </li>
+          <li>
+            <strong>Unclear ownership</strong>
+            <span>Resources with <code>Unknown</code>, <code>Unclear</code>, or <code>Inactive User</code> owners block lifecycle decisions.</span>
+          </li>
+          <li>
+            <strong>Excessive permissions</strong>
+            <span>Over-provisioned owners, members, and guests expand the attack surface without business justification.</span>
+          </li>
+          <li>
+            <strong>Risky external sharing</strong>
+            <span>Sites sharing externally without the <code>EXT-</code> prefix bypass security review controls.</span>
+          </li>
+          <li>
+            <strong>Unmanaged Power Platform apps</strong>
+            <span>Citizen-developed apps with HTTP or SQL connectors operate without security review or documented owners.</span>
+          </li>
+          <li>
+            <strong>Lack of lifecycle reviews</strong>
+            <span>Inactive Teams and sites remain open for years because no review cadence exists.</span>
+          </li>
+          <li>
+            <strong>Citizen developer risks</strong>
+            <span>Shadow IT in Power Apps bypasses change control, DLP policies, and compliance evidence requirements.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Project Solution -->
+    <section class="section section-alt" id="solution">
+      <div class="container">
+        <div class="section-header">
+          <h2>Project Solution</h2>
+          <p>An end-to-end governance model: policy, sample data, review scripts, workflows, and reports — from detection through documented remediation.</p>
+        </div>
+        <div class="solution-grid">
+          <div class="solution-item">
+            <h3>Governance Framework</h3>
+            <p>Roles, approvals, review cadence, and escalation paths for platform administration.</p>
+          </div>
+          <div class="solution-item">
+            <h3>Naming Conventions</h3>
+            <p>Department prefixes and <code>EXT-</code> standards to prevent sprawl at creation time.</p>
+          </div>
+          <div class="solution-item">
+            <h3>Lifecycle Management</h3>
+            <p>30, 90, 180-day, and annual reviews with archive and delete decision paths.</p>
+          </div>
+          <div class="solution-item">
+            <h3>Access Control Guidelines</h3>
+            <p>Least privilege, MFA context, guest sponsorship, and RBAC for admin roles.</p>
+          </div>
+          <div class="solution-item">
+            <h3>Power Platform Governance</h3>
+            <p>Environment strategy, DLP connector tiers, and app security review requirements.</p>
+          </div>
+          <div class="solution-item">
+            <h3>Security Review Checklist</h3>
+            <p>54-point review covering authentication, sharing, connectors, and audit readiness.</p>
+          </div>
+          <div class="solution-item">
+            <h3>PowerShell Inventory Scripts</h3>
+            <p>Simulation-mode scripts that flag risks and export CSV reports with production API notes.</p>
+          </div>
+          <div class="solution-item">
+            <h3>Sample CSV Data</h3>
+            <p>Fictional Contoso Labs inventories with deliberate governance flaws for realistic demos.</p>
+          </div>
+          <div class="solution-item">
+            <h3>Workflow Documentation</h3>
+            <p>Team requests, Power Automate approvals, quarterly access reviews, and lifecycle remediation.</p>
+          </div>
+          <div class="solution-item">
+            <h3>Reports and Templates</h3>
+            <p>IT forms, analyst-style governance reports, and security findings for leadership review.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Tools Used -->
+    <section class="section" id="tools">
+      <div class="container">
+        <div class="section-header">
+          <h2>Tools Used</h2>
+          <p>Technologies and platforms represented in this lab project.</p>
+        </div>
+        <div class="badges">
+          <span class="badge">Microsoft 365</span>
+          <span class="badge">SharePoint Online</span>
+          <span class="badge">Microsoft Teams</span>
+          <span class="badge">OneDrive</span>
+          <span class="badge">Power Platform</span>
+          <span class="badge">Power Automate</span>
+          <span class="badge">PowerShell</span>
+          <span class="badge">Excel</span>
+          <span class="badge">GitHub</span>
+          <span class="badge">Markdown</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Project Artifacts -->
+    <section class="section section-alt" id="artifacts">
+      <div class="container">
+        <div class="section-header">
+          <h2>Project Artifacts</h2>
+          <p>Major deliverables in the repository with skills demonstrated and links to source files.</p>
+        </div>
+        <div class="grid-3">
+
+          <article class="card">
+            <h3>Governance Framework</h3>
+            <p>Core policy defining scope, roles, principles, and approval paths for M365 workloads.</p>
+            <p class="card-skills">Skills: Policy design, stakeholder alignment, IT governance</p>
+            <a class="card-link" data-repo-path="docs/governance-framework.md" href="#" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>Naming Conventions</h3>
+            <p>Standards for Teams, SharePoint sites, groups, and Power Platform solutions with examples.</p>
+            <p class="card-skills">Skills: Standards documentation, sprawl prevention</p>
+            <a class="card-link" data-repo-path="docs/naming-conventions.md" href="#" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>Lifecycle Management</h3>
+            <p>Creation through archival and deletion with scheduled review intervals and owner duties.</p>
+            <p class="card-skills">Skills: Lifecycle design, accountability, compliance support</p>
+            <a class="card-link" data-repo-path="docs/lifecycle-management.md" href="#" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>Access Control Guidelines</h3>
+            <p>Least privilege, MFA, RBAC, guest access, and external sharing policies.</p>
+            <p class="card-skills">Skills: IAM concepts, permission hygiene, Zero Trust alignment</p>
+            <a class="card-link" data-repo-path="docs/access-control-guidelines.md" href="#" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>Power Platform Governance</h3>
+            <p>Environment strategy, DLP policies, connector risk tiers, and maker responsibilities.</p>
+            <p class="card-skills">Skills: Citizen developer governance, DLP, fusion team support</p>
+            <a class="card-link" data-repo-path="docs/power-platform-governance.md" href="#" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>Security Review Checklist</h3>
+            <p>Comprehensive checklist for provisioning reviews, audits, and security assessments.</p>
+            <p class="card-skills">Skills: Security review, audit readiness, risk assessment</p>
+            <a class="card-link" data-repo-path="docs/security-review-checklist.md" href="#" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>Admin Runbook</h3>
+            <p>Operational procedures for quarterly inventory reviews and platform administration tasks.</p>
+            <p class="card-skills">Skills: Runbook writing, operational IT support</p>
+            <a class="card-link" data-repo-path="docs/admin-runbook.md" href="#" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>Incident &amp; Escalation Runbook</h3>
+            <p>Severity matrix, containment steps, and escalation paths for governance incidents.</p>
+            <p class="card-skills">Skills: Incident response, escalation design</p>
+            <a class="card-link" data-repo-path="docs/incident-and-escalation-runbook.md" href="#" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>Sample CSV Data</h3>
+            <p>Fictional inventories for Teams, SharePoint, OneDrive, and Power Platform with built-in flaws.</p>
+            <p class="card-skills">Skills: Data modeling, governance scenario design</p>
+            <a class="card-link" data-repo-path="data/README.md" href="#" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>PowerShell Scripts</h3>
+            <p>Five simulation-mode scripts with shared helpers, risk scoring, and CSV report export.</p>
+            <p class="card-skills">Skills: PowerShell, automation concepts, reporting</p>
+            <a class="card-link" data-repo-path="scripts/README.md" href="#" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>Workflow Diagrams</h3>
+            <p>Mermaid diagrams for Team requests, access reviews, app review, and lifecycle remediation.</p>
+            <p class="card-skills">Skills: Process design, workflow documentation</p>
+            <a class="card-link" data-repo-path="workflows/workflow-diagrams.md" href="#" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>Sample Reports</h3>
+            <p>Governance and security reports with prioritized findings, owners, and target dates.</p>
+            <p class="card-skills">Skills: Technical writing, stakeholder communication</p>
+            <a class="card-link" data-repo-path="reports/sample-governance-review-report.md" href="#" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Governance Workflow -->
+    <section class="section" id="workflow">
+      <div class="container">
+        <div class="section-header">
+          <h2>Governance Workflow</h2>
+          <p>How resources move from request through lifecycle review and cleanup in the Contoso Labs model.</p>
+        </div>
+        <ol class="timeline">
+          <li>
+            <h3>1. Request Submitted</h3>
+            <p>User completes a Team or SharePoint request form with business purpose, sensitivity, and access needs.</p>
+          </li>
+          <li>
+            <h3>2. Manager Approval</h3>
+            <p>Manager validates business need, department alignment, and naming prefix before IT review.</p>
+          </li>
+          <li>
+            <h3>3. IT Platform Review</h3>
+            <p>Platform admin checks naming compliance, searches for duplicates, and selects templates and policies.</p>
+          </li>
+          <li>
+            <h3>4. Security Review</h3>
+            <p>Security team reviews external sharing, guest access, and sensitive data when triggered by policy.</p>
+          </li>
+          <li>
+            <h3>5. Resource Created</h3>
+            <p>Team or SharePoint site is provisioned with owners, retention labels, and sharing policies applied.</p>
+          </li>
+          <li>
+            <h3>6. Owner Assigned</h3>
+            <p>Primary and backup owners are assigned and notified of quarterly review responsibilities.</p>
+          </li>
+          <li>
+            <h3>7. Lifecycle Review Scheduled</h3>
+            <p>30-day check-in and quarterly access review are added to the governance calendar.</p>
+          </li>
+          <li>
+            <h3>8. Inactive Resources Reviewed</h3>
+            <p>Scripts flag resources beyond 180 days inactive; owners receive lifecycle review templates.</p>
+          </li>
+          <li>
+            <h3>9. Archive or Cleanup Decision</h3>
+            <p>Owner confirms continue, archive, merge, or delete — with compliance sign-off when required.</p>
+          </li>
+        </ol>
+        <p style="margin-top:1.5rem;">
+          <a class="btn btn-outline" data-repo-path="workflows/workflow-diagrams.md" href="#" target="_blank" rel="noopener">View Workflow Diagrams</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 7. Security & Compliance -->
+    <section class="section section-alt" id="security">
+      <div class="container">
+        <div class="section-header">
+          <h2>Security &amp; Compliance Focus</h2>
+          <p>Security topics documented and demonstrated through policies, checklists, sample data, and reports.</p>
+        </div>
+        <div class="security-grid">
+          <div class="security-topic">Authentication</div>
+          <div class="security-topic">MFA</div>
+          <div class="security-topic">Least Privilege</div>
+          <div class="security-topic">RBAC</div>
+          <div class="security-topic">Permissions Review</div>
+          <div class="security-topic">External Sharing</div>
+          <div class="security-topic">Guest Access</div>
+          <div class="security-topic">Data Protection</div>
+          <div class="security-topic">Connector Risks</div>
+          <div class="security-topic">Audit Readiness</div>
+          <div class="security-topic">Compliance Support</div>
+          <div class="security-topic">DLP Concepts</div>
+        </div>
+        <p style="margin-top:1.5rem; color: var(--color-text-muted); font-size: 0.95rem;">
+          Sample scenarios include ownerless sites with external sharing (<code>temp-site</code>),
+          orphaned HTTP Power Apps (<code>APP-UNKNOWN-LegacyTool</code>), and OneDrive users with
+          15–22 external links on sensitive data. See the
+          <a data-repo-path="reports/sample-security-review-report.md" href="#" target="_blank" rel="noopener">security review report</a>
+          for prioritized remediation.
+        </p>
+      </div>
+    </section>
+
+    <!-- 8. Automation & PowerShell -->
+    <section class="section" id="automation">
+      <div class="container">
+        <div class="section-header">
+          <h2>Automation &amp; PowerShell</h2>
+          <p>Simulation-mode scripts read sample CSV inventories, flag governance risks, and export reports to <code>reports/output/</code>. Production equivalents use Microsoft Graph, SharePoint Admin Center, and Power Platform Admin Center.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Get-M365TeamsInventory.ps1</h3>
+            <p>Reviews Teams for inactive workspaces, missing owners, high guest counts, and naming violations.</p>
+          </div>
+          <div class="card">
+            <h3>Get-SharePointSitesInventory.ps1</h3>
+            <p>Reviews sites for ownership gaps, external sharing without <code>EXT-</code> prefix, and inactivity.</p>
+          </div>
+          <div class="card">
+            <h3>Get-OneDriveAccessReview.ps1</h3>
+            <p>Flags high external sharing counts and sensitive data combined with stale access reviews.</p>
+          </div>
+          <div class="card">
+            <h3>Get-PowerPlatformInventory.ps1</h3>
+            <p>Identifies apps requiring security review, risky connectors, and missing or inactive owners.</p>
+          </div>
+          <div class="card">
+            <h3>Find-InactiveResources.ps1</h3>
+            <p>Consolidates all workloads into one remediation report sorted by High, Medium, and Low risk.</p>
+          </div>
+          <div class="card">
+            <h3>M365LabHelpers.ps1</h3>
+            <p>Shared naming rules, owner validation, risk scoring, CSV import/export, and table output.</p>
+          </div>
+        </div>
+        <pre class="code-block"><code><span class="comment"># Run from the scripts/ folder — no tenant credentials required</span>
+<span class="cmd">cd</span> m365-platform-administration-lab\scripts
+<span class="cmd">Set-ExecutionPolicy</span> -Scope Process -ExecutionPolicy Bypass
+
+<span class="cmd">.\Get-M365TeamsInventory.ps1</span>
+<span class="cmd">.\Get-SharePointSitesInventory.ps1</span>
+<span class="cmd">.\Get-OneDriveAccessReview.ps1</span>
+<span class="cmd">.\Get-PowerPlatformInventory.ps1</span>
+<span class="cmd">.\Find-InactiveResources.ps1</span>
+
+<span class="comment"># Reports saved to ../reports/output/</span></code></pre>
+      </div>
+    </section>
+
+    <!-- 9. Sample Findings -->
+    <section class="section section-alt" id="findings">
+      <div class="container">
+        <div class="section-header">
+          <h2>Sample Findings</h2>
+          <p>Results from a reference script run against fictional Contoso Labs sample data (2026-06-26).</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-value">5</span>
+            <span class="stat-label">Inactive Teams</span>
+            <span class="stat-detail">Including test team 123, John's Team</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">9</span>
+            <span class="stat-label">SharePoint Sites Flagged</span>
+            <span class="stat-detail">5 with external sharing, no EXT- prefix</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">4</span>
+            <span class="stat-label">High-Risk OneDrive Users</span>
+            <span class="stat-detail">Up to 22 external shares</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">9</span>
+            <span class="stat-label">Apps Need Security Review</span>
+            <span class="stat-detail">HTTP, SQL, Twitter connectors</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">28</span>
+            <span class="stat-label">Lifecycle Review Items</span>
+            <span class="stat-detail">High 12 / Medium 12 / Low 4</span>
+          </div>
+        </div>
+        <p style="margin-top:1.5rem;">
+          <a class="btn btn-outline" data-repo-path="reports/sample-governance-review-report.md" href="#" target="_blank" rel="noopener">Governance Report</a>
+          &nbsp;
+          <a class="btn btn-outline" data-repo-path="reports/sample-security-review-report.md" href="#" target="_blank" rel="noopener">Security Report</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 10. What I Learned -->
+    <section class="section" id="learned">
+      <div class="container">
+        <div class="section-header">
+          <h2>What I Learned</h2>
+          <p>Key takeaways from building this lab project.</p>
+        </div>
+        <ul class="learned-list">
+          <li>I learned how governance helps reduce platform sprawl by enforcing naming standards, ownership, and lifecycle reviews before problems compound.</li>
+          <li>I learned how ownership and lifecycle reviews improve accountability — when no one owns a resource, access certification and cleanup stall.</li>
+          <li>I learned how access controls, least privilege, and documentation support security — guests, external sharing, and admin roles all need defined policy.</li>
+          <li>I learned how PowerShell can support platform administration and reporting by turning CSV inventories into prioritized, repeatable risk findings.</li>
+          <li>I learned how Power Platform governance helps manage citizen developer risk through connector review, DLP awareness, and environment strategy.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 11. Resume Alignment -->
+    <section class="section section-alt" id="resume">
+      <div class="container">
+        <div class="section-header">
+          <h2>Resume Alignment</h2>
+          <p>How this project supports the Microsoft 365 Platform Administration Lab resume entry.</p>
+        </div>
+
+        <div class="resume-block">
+          <blockquote>Built a sample Microsoft 365 governance framework for managing Teams workspaces, SharePoint Online sites, OneDrive access, and Power Platform usage in an enterprise environment.</blockquote>
+          <p class="evidence">Evidence: <a data-repo-path="docs/governance-framework.md" href="#" target="_blank" rel="noopener">governance-framework.md</a>, <a data-repo-path="data/" href="#" target="_blank" rel="noopener">sample CSV data</a>, <a data-repo-path="scripts/" href="#" target="_blank" rel="noopener">PowerShell scripts</a></p>
+        </div>
+
+        <div class="resume-block">
+          <blockquote>Created naming convention standards, lifecycle review steps, access control guidelines, and documentation for reducing duplicate or unused collaboration spaces.</blockquote>
+          <p class="evidence">Evidence: <a data-repo-path="docs/naming-conventions.md" href="#" target="_blank" rel="noopener">naming-conventions.md</a>, <a data-repo-path="docs/lifecycle-management.md" href="#" target="_blank" rel="noopener">lifecycle-management.md</a>, <a data-repo-path="templates/" href="#" target="_blank" rel="noopener">templates/</a></p>
+        </div>
+
+        <div class="resume-block">
+          <blockquote>Documented security considerations related to authentication, permissions, data protection, citizen-developed apps, and Power Platform solution reviews.</blockquote>
+          <p class="evidence">Evidence: <a data-repo-path="docs/security-review-checklist.md" href="#" target="_blank" rel="noopener">security-review-checklist.md</a>, <a data-repo-path="reports/sample-security-review-report.md" href="#" target="_blank" rel="noopener">security report</a></p>
+        </div>
+
+        <div class="resume-block">
+          <blockquote>Practiced PowerShell-based administration concepts for reviewing users, groups, permissions, site ownership, and platform configuration.</blockquote>
+          <p class="evidence">Evidence: <a data-repo-path="scripts/README.md" href="#" target="_blank" rel="noopener">scripts/README.md</a>, <a data-repo-path="scripts/M365LabHelpers.ps1" href="#" target="_blank" rel="noopener">M365LabHelpers.ps1</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Interview Explanation -->
+    <section class="section" id="interview">
+      <div class="container">
+        <div class="section-header">
+          <h2>Interview Explanation</h2>
+          <p>Prepared talking points for recruiter screens and technical interviews.</p>
+        </div>
+
+        <div class="interview-box">
+          <h3>30-Second Explanation</h3>
+          <p>"I built a Microsoft 365 governance lab that shows how a platform team manages Teams, SharePoint, OneDrive, and Power Platform. It includes policy docs, sample inventories with realistic problems like ownerless sites and risky Power Apps, and PowerShell scripts that export prioritized risk reports. I can walk you from the governance policy to a specific finding to the remediation step I'd take."</p>
+        </div>
+
+        <div class="interview-box">
+          <h3>2-Minute Technical Explanation</h3>
+          <p>"I created Contoso Labs, a fictional tenant, and built a full governance model: naming standards, lifecycle reviews, access control guidelines, and Power Platform connector policies. I populated CSV inventories with deliberate audit-style problems — duplicate Finance Teams, a site called temp-site with external sharing and no owner, OneDrive users with high external link counts, and apps using HTTP connectors without security review. I wrote five PowerShell scripts in simulation mode that read those CSVs, assign High, Medium, and Low risk, and export reports. I also documented workflows, IT forms, and sample governance reports. Everything is simulation-only, but the structure mirrors enterprise IT: detect with inventory, prioritize by risk, remediate with owner attestation, and document evidence for compliance."</p>
+        </div>
+
+        <h3 style="margin-top:2rem; margin-bottom:0.5rem;">5 Interview Questions &amp; Answers</h3>
+
+        <div class="qa-item">
+          <strong>Q: Walk me through this project.</strong>
+          <p>Start with the business problem (sprawl, ownership, sharing), show the governance framework, run one script or open a sample report, and trace one finding like temp-site from detection to remediation.</p>
+        </div>
+        <div class="qa-item">
+          <strong>Q: How would you find inactive Teams in production?</strong>
+          <p>Use Teams usage reports via Microsoft Graph or Teams Admin Center, apply an inactivity threshold like 180 days, notify owners, and follow the lifecycle workflow before archiving or deleting.</p>
+        </div>
+        <div class="qa-item">
+          <strong>Q: What do you do when a SharePoint site has no owner?</strong>
+          <p>Restrict external sharing immediately, identify the site purpose, assign an interim owner from the department, complete a lifecycle review, and update the inventory — as modeled with temp-site in the lab data.</p>
+        </div>
+        <div class="qa-item">
+          <strong>Q: What Power Platform risks concern you most?</strong>
+          <p>HTTP and SQL connectors in production without review, apps in the Default environment, and orphaned owners — like APP-UNKNOWN-LegacyTool in the sample inventory.</p>
+        </div>
+        <div class="qa-item">
+          <strong>Q: Is this production experience?</strong>
+          <p>No — it's a structured lab with simulated data. It demonstrates my understanding of governance workflows and the same review logic I'd apply with Graph and admin center tools in a real role.</p>
+        </div>
+
+        <p style="margin-top:1.5rem;">
+          <a class="btn btn-outline" data-repo-path="FINAL_PROJECT_REVIEW.md" href="#" target="_blank" rel="noopener">Full Interview Prep Guide</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 13. Disclaimer -->
+    <section class="section section-alt" id="disclaimer">
+      <div class="container">
+        <div class="disclaimer">
+          <strong>Disclaimer</strong>
+          This is a lab project using simulated data for learning and portfolio purposes. It does not contain production tenant data, real user data, secrets, passwords, or confidential company information. It does not represent work performed in a real production Microsoft 365 tenant.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; <span id="year"></span> Microsoft 365 Platform Administration Lab &middot; Portfolio Project</p>
+      <p>
+        <a id="btn-github-footer" data-repo-path="" href="#" target="_blank" rel="noopener">GitHub Repository</a>
+        &nbsp;&middot;&nbsp;
+        <a data-repo-path="README.md" href="#" target="_blank" rel="noopener">Project README</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# PowerShell
+*.log
+
+# Optional: uncomment to exclude regenerated report CSVs from commits
+# reports/*.csv

@@ -1,0 +1,21 @@
+User,Department,SharedFilesCount,ExternalSharingCount,SensitiveDataFlag,LastReviewDate,ReviewNeeded
+Alex Morgan,Finance,24,3,No,2026-05-15,No
+Jordan Lee,HR,18,1,Yes,2026-04-20,No
+Sam Patel,Engineering,42,5,No,2026-05-28,No
+Casey Nguyen,IT,15,0,No,2026-06-01,No
+Taylor Brooks,Sales,56,18,Yes,2026-03-10,Yes
+Morgan Ellis,Operations,12,2,No,2026-04-05,No
+Quinn Adams,Legal,8,0,Yes,2026-06-10,No
+Jamie Ortiz,Facilities,14,2,No,2026-05-20,No
+Chris Johnson,Engineering,22,0,No,2025-08-15,Yes
+Pat Rivera,Finance,35,12,Yes,2026-01-20,Yes
+Riley Chen,Marketing,31,4,No,2026-05-22,No
+Dana Kim,Sales,47,22,Yes,2025-12-01,Yes
+Drew Martinez,Finance,28,15,Yes,2025-11-10,Yes
+Robin Hayes,IT,9,1,No,2026-05-18,No
+Avery Collins,HR,14,2,Yes,2026-04-30,No
+Blake Turner,Operations,6,0,No,2026-06-05,No
+Cameron Reed,Legal,11,1,Yes,2026-03-25,No
+Emery Shaw,Engineering,33,6,No,2026-05-12,No
+Renee Park,Facilities,8,0,No,2026-06-02,No
+Logan Price,Facilities,11,9,No,2026-02-15,Yes

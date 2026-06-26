@@ -1,0 +1,22 @@
+TeamName,Owner,Department,CreatedDate,LastActivityDate,MemberCount,GuestUsers,Status,ReviewNeeded
+FIN-BudgetPlanning-2025,Alex Morgan,Finance,2025-01-15,2026-06-20,12,2,Active,No
+HR-NewHire-Onboarding,Jordan Lee,HR,2024-08-01,2026-06-18,18,0,Active,No
+ENG-ProductLaunch-Alpha,Sam Patel,Engineering,2025-02-10,2026-06-22,25,5,Active,No
+IT-PlatformOps-Team,Casey Nguyen,IT,2023-11-20,2026-06-21,8,0,Active,No
+FAC-BuildingMaintenance-2025,Jamie Ortiz,Facilities,2025-04-01,2026-06-14,9,0,Active,No
+SALES-ContosoDeal-2024,Taylor Brooks,Sales,2024-03-05,2026-02-14,15,8,Under Review,Yes
+OPS-Warehouse-Logistics,Morgan Ellis,Operations,2024-07-08,2026-05-28,14,0,Active,No
+LEGAL-VendorReview-2025,Quinn Adams,Legal,2025-01-22,2026-06-10,6,3,Active,No
+HR-DEPT-SharedServices,Jordan Lee,HR,2022-06-01,2026-06-19,45,0,Active,No
+ENG-DEPT-Architecture,Sam Patel,Engineering,2022-09-12,2026-05-30,30,1,Active,No
+IT-Project-M365Migration,Casey Nguyen,IT,2024-11-01,2026-06-01,9,0,Active,No
+EXT-SALES-PartnerPortal-2025,Taylor Brooks,Sales,2025-03-01,2026-06-17,11,12,Active,Yes
+FIN-Budget-Team,Alex Morgan,Finance,2024-09-20,2026-06-15,9,1,Active,Yes
+MKT-Campaign-Summer2024,Riley Chen,Marketing,2024-05-12,2024-11-30,10,1,Inactive,Yes
+test team 123,Unknown,Marketing,2024-06-01,2024-10-01,3,0,Active,Yes
+John's Team,Chris Johnson,Engineering,2023-12-15,2024-04-20,4,0,Inactive,Yes
+FINANCE BUDGET TEAM,Pat Rivera,Finance,2024-02-28,2026-01-05,7,0,Under Review,Yes
+PROJ-LegacyMigration,Inactive User,IT,2023-01-10,2023-08-22,5,2,Archived,Yes
+FAC-DEPT-CampusOps,Jamie Ortiz,Facilities,2023-02-15,2026-06-08,16,0,Active,No
+Team Sales Updates,Unclear,Sales,2024-01-20,2024-08-05,6,3,Inactive,Yes
+MKT-DEPT-BrandHub,Riley Chen,Marketing,2023-04-18,2026-06-05,22,0,Active,No

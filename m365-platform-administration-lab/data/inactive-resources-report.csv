@@ -1,0 +1,20 @@
+﻿ResourceName,ResourceType,Owner,LastActivityDate,DaysInactive,RiskLevel,RecommendedAction
+temp-site,SharePoint Site,Unknown,2024-09-15,649,High,Restrict external sharing; assign owner immediately
+SharedDocuments-Old,SharePoint Site,Unknown,2022-11-05,1329,High,Compliance review; assign owner; restrict sharing
+APP-UNKNOWN-LegacyTool,Power App,Unknown,2023-06-01,1121,High,Disable immediately; Security Team review required
+PROJ-LegacyMigration,SharePoint Site,Inactive User,2023-08-20,1041,High,Restrict external sharing; assign interim owner
+PROJ-LegacyMigration,Team,Inactive User,2023-08-22,1039,High,Assign owner or delete; review guest access
+test team 123,Team,Unknown,2024-10-01,633,High,Assign owner or delete; fix naming
+old-facilities,SharePoint Site,Unclear,2023-03-22,1182,High,Assign owner; archive or delete; review external sharing
+APP-IT-PasswordResetPortal,Power App,Inactive User,2025-08-10,320,High,Disable immediately; complete security review
+Dana Kim,OneDrive User,Dana Kim,2025-12-01,207,High,Reduce external shares; sensitive data review
+Drew Martinez,OneDrive User,Drew Martinez,2025-11-10,228,High,Finance user; review 15 external sharing links
+John's Team,Team,Chris Johnson,2024-04-20,797,Medium,Archive; naming non-compliant; project closed
+Johns-Project-Site,SharePoint Site,Chris Johnson,2024-04-18,799,Medium,Archive inactive project site
+MKT-Campaign-Summer2024,Team,Riley Chen,2024-11-30,573,Medium,Archive after owner confirmation
+MKT-Campaign-Summer2024,SharePoint Site,Riley Chen,2024-11-28,575,Medium,Archive site; migrate retained content
+Team Sales Updates,Team,Unclear,2024-08-05,690,Medium,Assign owner; review 3 guest users
+APP-MKT-SocialScheduler,Power App,Riley Chen,2024-11-30,573,Medium,Decommission; Twitter connector DLP violation
+Logan Price,OneDrive User,Logan Price,2026-02-15,131,Low,Include in quarterly access review; 9 external shares
+FINANCE BUDGET TEAM,Team,Pat Rivera,2026-01-05,172,Low,Merge with FIN-BudgetPlanning-2025; rename
+SALES-ContosoDeal-2024,Team,Taylor Brooks,2026-02-14,132,Low,Complete under-review; validate 8 guests

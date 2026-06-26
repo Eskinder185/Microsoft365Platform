@@ -1,0 +1,21 @@
+SiteName,URL,Owner,Department,CreatedDate,LastModifiedDate,StorageUsedGB,ExternalSharingEnabled,Status,ReviewNeeded
+FIN-BudgetPlanning-2025,https://contoso.sharepoint.com/sites/FIN-BudgetPlanning-2025,Alex Morgan,Finance,2025-01-15,2026-06-18,4.2,No,Active,No
+HR-NewHire-Onboarding,https://contoso.sharepoint.com/sites/HR-NewHire-Onboarding,Jordan Lee,HR,2024-08-01,2026-06-15,2.8,No,Active,No
+ENG-ProductLaunch-Alpha,https://contoso.sharepoint.com/sites/ENG-ProductLaunch-Alpha,Sam Patel,Engineering,2025-02-10,2026-06-20,12.5,No,Active,No
+IT-PlatformOps-Team,https://contoso.sharepoint.com/sites/IT-PlatformOps-Team,Casey Nguyen,IT,2023-11-20,2026-06-19,1.1,No,Active,No
+FAC-BuildingMaintenance-2025,https://contoso.sharepoint.com/sites/FAC-BuildingMaintenance-2025,Jamie Ortiz,Facilities,2025-04-01,2026-06-12,1.9,No,Active,No
+SALES-ContosoDeal-2024,https://contoso.sharepoint.com/sites/SALES-ContosoDeal-2024,Taylor Brooks,Sales,2024-03-05,2026-02-10,8.7,Yes,Under Review,Yes
+OPS-Warehouse-Logistics,https://contoso.sharepoint.com/sites/OPS-Warehouse-Logistics,Morgan Ellis,Operations,2024-07-08,2026-05-25,6.9,No,Active,No
+LEGAL-VendorReview-2025,https://contoso.sharepoint.com/sites/LEGAL-VendorReview-2025,Quinn Adams,Legal,2025-01-22,2026-06-08,2.2,No,Active,No
+HR-DEPT-SharedServices,https://contoso.sharepoint.com/sites/HR-DEPT-SharedServices,Jordan Lee,HR,2022-06-01,2026-06-17,15.3,No,Active,No
+EXT-SALES-PartnerPortal-2025,https://contoso.sharepoint.com/sites/EXT-SALES-PartnerPortal-2025,Taylor Brooks,Sales,2025-03-01,2026-06-16,9.2,Yes,Active,Yes
+FIN-Budget-Team,https://contoso.sharepoint.com/sites/FIN-Budget-Team,Alex Morgan,Finance,2024-09-20,2026-06-12,5.1,No,Active,Yes
+FAC-DEPT-CampusOps,https://contoso.sharepoint.com/sites/FAC-DEPT-CampusOps,Jamie Ortiz,Facilities,2023-02-15,2026-06-07,3.6,No,Active,No
+MKT-Campaign-Summer2024,https://contoso.sharepoint.com/sites/MKT-Campaign-Summer2024,Riley Chen,Marketing,2024-05-12,2024-11-28,3.4,No,Inactive,Yes
+temp-site,https://contoso.sharepoint.com/sites/temp-site,Unknown,Marketing,2024-06-01,2024-09-15,0.3,Yes,Active,Yes
+Johns-Project-Site,https://contoso.sharepoint.com/sites/Johns-Project-Site,Chris Johnson,Engineering,2023-12-15,2024-04-18,1.8,No,Inactive,Yes
+PROJ-LegacyMigration,https://contoso.sharepoint.com/sites/PROJ-LegacyMigration,Inactive User,IT,2023-01-10,2023-08-20,22.0,Yes,Archived,Yes
+SharedDocuments-Old,https://contoso.sharepoint.com/sites/SharedDocuments-Old,Unknown,IT,2021-03-22,2022-11-05,45.6,Yes,Inactive,Yes
+ENG-DEPT-Architecture,https://contoso.sharepoint.com/sites/ENG-DEPT-Architecture,Sam Patel,Engineering,2022-09-12,2026-05-28,18.4,No,Active,No
+IT-Project-M365Migration,https://contoso.sharepoint.com/sites/IT-Project-M365Migration,Casey Nguyen,IT,2024-11-01,2026-05-30,3.9,No,Active,No
+old-facilities,https://contoso.sharepoint.com/sites/old-facilities,Unclear,Facilities,2022-05-10,2023-03-22,2.1,Yes,Inactive,Yes
